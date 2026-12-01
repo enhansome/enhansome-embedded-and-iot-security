@@ -21,7 +21,7 @@
                 "open_issues": 98,
                 "owner": "threat9",
                 "repo": "routersploit",
-                "stars": 13357,
+                "stars": 13361,
                 "topics": [
                   "bruteforce",
                   "creds",
@@ -101,11 +101,11 @@
                 "id": 169076171,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-27T16:12:59Z",
-                "open_issues": 28,
+                "last_commit": "2026-11-30T10:31:27Z",
+                "open_issues": 25,
                 "owner": "emsec",
                 "repo": "hal",
-                "stars": 853,
+                "stars": 854,
                 "topics": [
                   "embedded-security",
                   "fpga",
@@ -192,11 +192,11 @@
                 "id": 4869294,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-29T23:51:14Z",
-                "open_issues": 803,
+                "last_commit": "2026-12-01T07:01:04Z",
+                "open_issues": 798,
                 "owner": "radareorg",
                 "repo": "radare2",
-                "stars": 25538,
+                "stars": 25545,
                 "topics": [
                   "binary-analysis",
                   "c",
@@ -228,7 +228,7 @@
                 "open_issues": 103,
                 "owner": "ReFirmLabs",
                 "repo": "binwalk",
-                "stars": 14756,
+                "stars": 14757,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:43:11.900Z"
@@ -245,11 +245,11 @@
                 "id": 290152313,
                 "language": "Shell",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-23T08:10:17Z",
-                "open_issues": 21,
+                "last_commit": "2026-12-01T07:41:16Z",
+                "open_issues": 19,
                 "owner": "e-m-b-a",
                 "repo": "emba",
-                "stars": 3788,
+                "stars": 3789,
                 "topics": [
                   "artificial-intelligence",
                   "binary-analysis",
@@ -415,7 +415,7 @@
                 "id": 170100702,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-25T08:12:24Z",
+                "last_commit": "2026-11-30T10:10:01Z",
                 "open_issues": 47,
                 "owner": "fkie-cad",
                 "repo": "fact_extractor",
@@ -748,7 +748,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T23:56:49.040Z",
+    "last_updated": "2026-12-01T08:28:53.735Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome embedded and IoT security resources.",
@@ -757,10 +757,10 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2023-10-17T12:23:20Z",
-      "open_issues": 5,
+      "open_issues": 4,
       "owner": "fkie-cad",
       "repo": "awesome-embedded-and-iot-security",
-      "stars": 2543,
+      "stars": 2544,
       "topics": [
         "awesome",
         "awesome-list",
